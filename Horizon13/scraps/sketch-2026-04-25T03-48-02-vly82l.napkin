@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "created": "2026-04-25T03:48:02.511Z",
+  "modified": "2026-04-25T03:48:35.706Z",
+  "objects": [
+    {
+      "id": "mgsbhsv46",
+      "type": "rect",
+      "x": 76,
+      "y": 137,
+      "width": 987,
+      "height": 491,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "9pevejqnv",
+      "type": "ellipse",
+      "x": 96,
+      "y": 158,
+      "width": 84,
+      "height": 38,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "sga13chz1",
+      "type": "rect",
+      "x": 219,
+      "y": 156,
+      "width": 809,
+      "height": 60,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "hlq44lzdt",
+      "type": "rect",
+      "x": 95,
+      "y": 237,
+      "width": 943,
+      "height": 364,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "created": "2026-04-25T03:55:06.802Z",
+  "modified": "2026-04-25T04:08:26.605Z",
+  "objects": [
+    {
+      "id": "pw90alpto",
+      "type": "rect",
+      "x": 76,
+      "y": 138,
+      "width": 1000,
+      "height": 488,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "878gog1yq",
+      "type": "rect",
+      "x": 119,
+      "y": 157,
+      "width": 923,
+      "height": 81,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "4r591t014",
+      "type": "rect",
+      "x": 123,
+      "y": 259,
+      "width": 394,
+      "height": 345,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "vft8oepad",
+      "type": "rect",
+      "x": 558,
+      "y": 256,
+      "width": 462,
+      "height": 339,
+      "data": {
+        "fill": null,
+        "stroke": "#8B2500",
+        "strokeWidth": 2
+      }
+    },
+    {
+      "id": "hi2yuxyvr",
+      "type": "text",
+      "x": 420,
+      "y": 188,
+      "data": {
+        "content": "Header",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 52,
+      "height": 21
+    },
+    {
+      "id": "zxpkkvhao",
+      "type": "text",
+      "x": 214,
+      "y": 366,
+      "data": {
+        "content": "Website Infor about what is does",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 140,
+      "height": 42
+    },
+    {
+      "id": "7908zddns",
+      "type": "text",
+      "x": 686,
+      "y": 361,
+      "data": {
+        "content": "Some random animations",
+        "fontSize": 16,
+        "color": "#8B2500",
+        "bold": false
+      },
+      "width": 100,
+      "height": 42
+    }
+  ]
+}
